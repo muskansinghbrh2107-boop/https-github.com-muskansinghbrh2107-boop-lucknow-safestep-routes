@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797504481298,
+      "tag": "0000_create_community_reports",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797505106758,
+      "tag": "0001_restrict_community_reports_access",
+      "breakpoints": true
+    }
+  ]
+}
